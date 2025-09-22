@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="bot_phone_num">+82 10-1234-5678</string>
+    <string name="bot_social_handle">\@kawaiikelp</string>
+    <string name="bot_mail_addr">321plek@gmail.com</string>
+    <string name="top_title">Android Armature Developer</string>
+    <string name="top_name">KawaiiKelp</string>
+</resources>
